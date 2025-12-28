@@ -1,0 +1,77 @@
+{
+  "documents": [
+    {
+      "id": "4d64ddf3-375e-4f5e-8714-81285696d4a1",
+      "filename": "Design Discussion. 18_12_2025.docx",
+      "originalPath": "uploads/1766467328207-440402598-Design Discussion. 18_12_2025.docx",
+      "uploadDate": "2025-12-23T05:22:08.257Z",
+      "fileType": ".docx",
+      "size": 13918,
+      "chunks": 21
+    },
+    {
+      "id": "b2d866d8-355b-434a-8482-3b9b0ee572af",
+      "filename": "Design Discussion_ 16_12_2025.docx",
+      "originalPath": "uploads/1766471566658-423282536-Design Discussion_ 16_12_2025.docx",
+      "uploadDate": "2025-12-23T06:32:46.757Z",
+      "fileType": ".docx",
+      "size": 15859,
+      "chunks": 22
+    },
+    {
+      "id": "c19f539a-5398-4cf2-9bdb-57ededa56ed6",
+      "filename": "Design Discussion. 18_12_2025.docx",
+      "originalPath": "uploads/1766474602597-631735129-Design Discussion. 18_12_2025.docx",
+      "uploadDate": "2025-12-23T07:23:22.847Z",
+      "fileType": ".docx",
+      "size": 13918,
+      "chunks": 21
+    },
+    {
+      "id": "b2d36133-ba7c-4694-8527-d1992f2066a6",
+      "filename": "Design Discussion_ 16_12_2025.docx",
+      "originalPath": "uploads/1766474614494-398994699-Design Discussion_ 16_12_2025.docx",
+      "uploadDate": "2025-12-23T07:23:34.575Z",
+      "fileType": ".docx",
+      "size": 15859,
+      "chunks": 22
+    },
+    {
+      "id": "e58aa02f-f13d-4513-9abf-8ce9d28b76fb",
+      "filename": "Design Discussion_ 15_12_2025.docx",
+      "originalPath": "uploads/1766474624763-622950417-Design Discussion_ 15_12_2025.docx",
+      "uploadDate": "2025-12-23T07:23:44.788Z",
+      "fileType": ".docx",
+      "size": 14985,
+      "chunks": 18
+    },
+    {
+      "id": "7e934892-cb20-4913-a8d6-1691334d6e86",
+      "filename": "DD 12:14:2025.docx",
+      "originalPath": "uploads/1766512987316-221511260-DD 12:14:2025.docx",
+      "uploadDate": "2025-12-23T18:03:07.403Z",
+      "fileType": ".docx",
+      "size": 15132,
+      "chunks": 21
+    },
+    {
+      "id": "e262b718-8784-45bb-abcf-fa6e6744fa07",
+      "filename": "12:14:2025 DD.docx",
+      "originalPath": "uploads/1766513262664-972810974-12:14:2025 DD.docx",
+      "uploadDate": "2025-12-23T18:07:42.738Z",
+      "fileType": ".docx",
+      "size": 15098,
+      "chunks": 21
+    },
+    {
+      "id": "3da68234-f3f4-4844-901d-53b5850bea55",
+      "filename": "DD_ 12_11_2025.docx",
+      "originalPath": "uploads/1766513550994-474472426-DD_ 12_11_2025.docx",
+      "uploadDate": "2025-12-23T18:12:31.030Z",
+      "fileType": ".docx",
+      "size": 14327,
+      "chunks": 18
+    }
+  ],
+  "lastUpdated": "2025-12-23T18:12:39.470Z"
+}

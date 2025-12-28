@@ -1,0 +1,105 @@
+# Sample Product Requirements Document (PRD)
+## Patient Management System - Save Button Functionality
+
+**Document Type:** Product Requirements Document  
+**Date:** 11/03/2025  
+**Participants:** Jalpan Shah, Kshama Srivastav, Archit Sarma  
+**Status:** Approved
+
+---
+
+## Overview
+
+This document outlines the functionality and behavior of the Save button across all screens in the Patient Management System.
+
+## Patient Screen - Save Button
+
+### Requirement: Save Button State
+
+The save button on the patient screen is **never disabled**. This design decision was made to ensure users can always save their work, even with incomplete data.
+
+**Rationale:**
+- Users should be able to save partial information
+- Auto-save functionality works in conjunction with manual save
+- Validation messages guide users to complete required fields
+- Prevents data loss during system interruptions
+
+### Save Button Behavior
+
+1. **Always Enabled:** The save button remains clickable at all times
+2. **Validation:** Upon clicking save, the system validates required fields
+3. **Partial Save:** Allows saving incomplete forms with appropriate warnings
+4. **Auto-save:** Runs every 2 minutes in the background
+
+---
+
+## Communication System
+
+### Dynamic Fields
+
+The main flows of communication **do have dynamic fields**. These fields adjust based on:
+- Patient type (in-patient vs out-patient)
+- Department selection
+- Communication channel (SMS, Email, Portal)
+
+### Message Delivery
+
+**Decision on Sending Messages by Cron:**
+
+After extensive discussion, the team decided to implement **batch message sending via cron jobs** for the following reasons:
+
+1. **Performance:** Reduces system load during peak hours
+2. **Cost Optimization:** Allows batch processing of SMS messages
+3. **Scheduling:** Messages sent at optimal times (9 AM - 6 PM)
+4. **Retry Logic:** Failed messages automatically retry in next batch
+
+**Cron Schedule:**
+- Appointment reminders: Every 2 hours (8 AM - 8 PM)
+- Lab results: Daily at 10 AM
+- Billing notifications: Daily at 2 PM
+- Emergency alerts: Real-time (not via cron)
+
+---
+
+## Legal Guardian Rules
+
+### Can a Patient be its Own Legal Guardian?
+
+**Answer: Yes, with conditions**
+
+A patient can be listed as their own legal guardian in the following scenarios:
+
+1. **Age Requirement:** Patient must be 18 years or older
+2. **Mental Competency:** Patient must be deemed mentally competent
+3. **Legal Status:** No court-appointed guardian exists
+4. **Consent:** Patient must actively consent to this designation
+
+**Exception Cases:**
+- Minors cannot be their own legal guardian
+- Court-appointed guardians take precedence
+- Power of Attorney may override in specific situations
+
+**System Behavior:**
+- Age validation: System checks patient DOB before allowing self-guardian
+- Warning message: Displays when patient selects self as guardian
+- Audit trail: Logs all guardian assignments
+
+---
+
+## Test Cases Reference
+
+See related document: "Test Cases - Patient Screen v2.3" for complete testing scenarios.
+
+---
+
+## Approval Signatures
+
+- Product Owner: [Approved] - 11/03/2025
+- Tech Lead: [Approved] - 11/03/2025
+- QA Lead: [Approved] - 11/03/2025
+
+---
+
+**Document Version:** 1.0  
+**Last Updated:** 11/03/2025  
+**Next Review:** 12/03/2025
